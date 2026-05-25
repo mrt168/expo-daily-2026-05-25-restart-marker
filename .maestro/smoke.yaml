@@ -1,0 +1,12 @@
+appId: com.mrt168.restartmarker
+---
+- launchApp
+- assertVisible:
+    id: "stats-header"
+- assertVisible: "今日扱うタスク"
+- tapOn:
+    id: "add-task-fab"
+- assertVisible: "新しいタスク"
+- inputText: "テストタスク"
+- tapOn: "追加"
+- assertVisible: "テストタスク"
