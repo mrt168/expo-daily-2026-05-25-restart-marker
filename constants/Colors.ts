@@ -1,0 +1,20 @@
+export const Colors = {
+  primary: "#3B5BDB",
+  primaryDark: "#2641A6",
+  accent: "#FAB005",
+  background: "#F8F9FA",
+  card: "#FFFFFF",
+  text: "#212529",
+  subtext: "#868E96",
+  border: "#E9ECEF",
+  success: "#37B24D",
+  reasons: {
+    meeting: "#845EF7",
+    slack: "#22B8CF",
+    fatigue: "#FF6B6B",
+    household: "#94D82D",
+    errand: "#FFA94D",
+    self: "#F783AC",
+    other: "#ADB5BD",
+  },
+} as const;
